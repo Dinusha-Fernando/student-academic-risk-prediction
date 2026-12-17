@@ -1,0 +1,248 @@
+{
+  "dataset_rows": 649,
+  "dataset_cols": 33,
+  "missing_values": 0,
+  "duplicates": 0,
+  "passing_count": 549,
+  "at_risk_count": 100,
+  "passing_pct": 84.59,
+  "at_risk_pct": 15.41,
+  "train_size": 519,
+  "test_size": 130,
+  "studytime_at_risk_pct": {
+    "< 2 hrs": 23.58,
+    "2\u20135 hrs": 13.44,
+    "5\u201310 hrs": 7.22,
+    "> 10 hrs": 5.71
+  },
+  "absences_stats": {
+    "passing_mean": 3.49,
+    "at_risk_mean": 4.61,
+    "passing_median": 2.0,
+    "at_risk_median": 2.5
+  },
+  "famsup_at_risk_pct": {
+    "no": 17.13,
+    "yes": 14.32
+  },
+  "failures_at_risk_pct": {
+    "0": 9.29,
+    "1": 45.71,
+    "2": 50.0,
+    "3": 64.29
+  },
+  "top_correlations": {
+    "failures": 0.3802,
+    "studytime": -0.1651,
+    "Fedu": -0.1462,
+    "Medu": -0.1448,
+    "Dalc": 0.1236,
+    "Walc": 0.1162
+  },
+  "best_rf_params": {
+    "n_estimators": 500,
+    "min_samples_leaf": 6,
+    "max_features": 0.3,
+    "max_depth": 6
+  },
+  "best_hgb_params": {
+    "min_samples_leaf": 20,
+    "max_iter": 80,
+    "max_depth": 4,
+    "learning_rate": 0.02,
+    "l2_regularization": 5.0
+  },
+  "optimal_hgb_threshold": 0.16,
+  "hgb_uncalibrated_test": {
+    "Accuracy": 0.8154,
+    "Precision": 0.4375,
+    "Recall": 0.7,
+    "F1-score": 0.5385,
+    "ROC-AUC": 0.7895,
+    "PR-AUC": 0.3867,
+    "Brier": 0.1569
+  },
+  "cv_results": {
+    "Majority Baseline": {
+      "CV Accuracy": 0.8459,
+      "CV Recall": 0.0,
+      "CV F1-score": 0.0,
+      "CV ROC-AUC": 0.5,
+      "CV PR-AUC": 0.1541
+    },
+    "Logistic Regression": {
+      "CV Accuracy": 0.7534,
+      "CV Recall": 0.625,
+      "CV F1-score": 0.4386,
+      "CV ROC-AUC": 0.7557,
+      "CV PR-AUC": 0.3892
+    },
+    "Decision Tree": {
+      "CV Accuracy": 0.7611,
+      "CV Recall": 0.6625,
+      "CV F1-score": 0.4609,
+      "CV ROC-AUC": 0.7399,
+      "CV PR-AUC": 0.375
+    },
+    "Random Forest (Tuned)": {
+      "CV Accuracy": 0.7919,
+      "CV Recall": 0.7125,
+      "CV F1-score": 0.5135,
+      "CV ROC-AUC": 0.8409,
+      "CV PR-AUC": 0.4621
+    },
+    "HistGradientBoosting (Calibrated)": {
+      "CV Accuracy": 0.7649,
+      "CV Recall": 0.7875,
+      "CV F1-score": 0.5081,
+      "CV ROC-AUC": 0.8239,
+      "CV PR-AUC": 0.4505
+    }
+  },
+  "test_results": {
+    "Majority Baseline": {
+      "Threshold": 0.5,
+      "Accuracy": 0.8462,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1-score": 0.0,
+      "F2-score": 0.0,
+      "ROC-AUC": 0.5,
+      "PR-AUC": 0.1538,
+      "Brier": 0.1538
+    },
+    "Logistic Regression": {
+      "Threshold": 0.5,
+      "Accuracy": 0.7692,
+      "Precision": 0.3529,
+      "Recall": 0.6,
+      "F1-score": 0.4444,
+      "F2-score": 0.5263,
+      "ROC-AUC": 0.7759,
+      "PR-AUC": 0.3399,
+      "Brier": 0.1549
+    },
+    "Decision Tree": {
+      "Threshold": 0.5,
+      "Accuracy": 0.7077,
+      "Precision": 0.275,
+      "Recall": 0.55,
+      "F1-score": 0.3667,
+      "F2-score": 0.4583,
+      "ROC-AUC": 0.6018,
+      "PR-AUC": 0.2494,
+      "Brier": 0.2024
+    },
+    "Random Forest (Tuned)": {
+      "Threshold": 0.5,
+      "Accuracy": 0.8308,
+      "Precision": 0.4688,
+      "Recall": 0.75,
+      "F1-score": 0.5769,
+      "F2-score": 0.6696,
+      "ROC-AUC": 0.8091,
+      "PR-AUC": 0.4099,
+      "Brier": 0.1417
+    },
+    "HistGradientBoosting (Calibrated)": {
+      "Threshold": 0.16,
+      "Accuracy": 0.8308,
+      "Precision": 0.4722,
+      "Recall": 0.85,
+      "F1-score": 0.6071,
+      "F2-score": 0.7328,
+      "ROC-AUC": 0.81,
+      "PR-AUC": 0.411,
+      "Brier": 0.1077
+    }
+  },
+  "best_model": "HistGradientBoosting (Calibrated)",
+  "best_confusion_matrix": {
+    "tn": 91,
+    "fp": 19,
+    "fn": 3,
+    "tp": 17
+  },
+  "top_features": [
+    {
+      "feature": "school",
+      "importance": 0.0906,
+      "std": 0.0328
+    },
+    {
+      "feature": "failures",
+      "importance": 0.0781,
+      "std": 0.0231
+    },
+    {
+      "feature": "higher",
+      "importance": 0.0442,
+      "std": 0.0197
+    },
+    {
+      "feature": "guardian",
+      "importance": 0.0185,
+      "std": 0.0106
+    },
+    {
+      "feature": "Fedu",
+      "importance": 0.0079,
+      "std": 0.0113
+    },
+    {
+      "feature": "Walc",
+      "importance": 0.0067,
+      "std": 0.0057
+    },
+    {
+      "feature": "address",
+      "importance": 0.0061,
+      "std": 0.0018
+    },
+    {
+      "feature": "traveltime",
+      "importance": 0.0057,
+      "std": 0.0038
+    },
+    {
+      "feature": "schoolsup",
+      "importance": 0.0044,
+      "std": 0.0024
+    },
+    {
+      "feature": "freetime",
+      "importance": 0.0025,
+      "std": 0.0017
+    }
+  ],
+  "subgroup_audit": {
+    "school": {
+      "GP": {
+        "n": 84,
+        "at_risk": 7,
+        "recall": 0.7143,
+        "fpr": 0.0649
+      },
+      "MS": {
+        "n": 46,
+        "at_risk": 13,
+        "recall": 0.9231,
+        "fpr": 0.4242
+      }
+    },
+    "sex": {
+      "F": {
+        "n": 80,
+        "at_risk": 10,
+        "recall": 0.9,
+        "fpr": 0.1571
+      },
+      "M": {
+        "n": 50,
+        "at_risk": 10,
+        "recall": 0.8,
+        "fpr": 0.2
+      }
+    }
+  }
+}
