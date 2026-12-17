@@ -1,6 +1,6 @@
 # Student Academic Performance Analysis and Prediction Using Machine Learning
 
-**Course:** COM4303 – Data Science (Assignment 3)  
+
 **Author:** Dinusha Fernando  
 **Domain:** Education | **Approach:** Exploratory Data Analysis & Predictive Analytics (Supervised Binary Classification)  
 **Dataset:** [UCI Student Performance Dataset (`data/student-por.csv`)](https://archive.ics.uci.edu/dataset/320/student+performance)
